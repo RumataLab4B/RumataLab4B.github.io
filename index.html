@@ -8,22 +8,21 @@
     background-size: cover;      /* Scales the image to cover the entire container */
     background-attachment: fixed;/* Fixes the image position during scrolling */
     background-color: #cccccc;   /* Fallback color if the image fails to load */
-    background-image: linear-gradient(to bottom, #6ec06ec8, #638063); 
-    font-family: "Courier New"
+    background-image: linear-gradient(to bottom, #00175a, #00175a); /* #6ec06ec8, #638063); */
+    
+    color: #343484;
+    font-family: 'Times New Roman', Times, serif;
+  font-size: 1.3rem;
     
     }
     .main{
-    /*  background-image: url("greenW8.jpg");
+     background-image: url("blueFon1.png");
     background-repeat: no-repeat;
     background-size: cover;     
     /*background-attachment: fixed;
     background-color: #cccccc;   /* Fallback color if the image fails to load */
-    background-color: #a8a8a8;
-        border-radius: 14px;
-
-
-
-      /* background-color: rgb(231, 243, 234);   /* #015612;    /* rgb(12, 50, 7);*/
+   /* background-color: #a8a8a8;  */
+      border-radius: 14px;
        padding-top: 10px;
        padding-bottom: 40px;
        width: 98%; /* Занимает всю ширину */
@@ -32,10 +31,7 @@
       margin-left: auto;
        margin-right: auto;
     }
-   /* .div{
-      margin: auto;
-      text-align: center;
-    }*/
+  
     .img_a{
       display: block;
       margin-left: auto;
@@ -48,9 +44,11 @@
       display: block;
       margin-left: auto;
       margin-right: auto;
-      width: 80%;
+      width: 90%;
+      max-width: 800px;
+
       border-radius: 14px;
-      margin-top: 34px;
+      margin-top: 80px;
      
       padding-top: 10px;
       padding-bottom: 10px;
@@ -59,6 +57,46 @@
       background-color: #FFFFFF; /* rgb(88, 88, 88);  */
 
     }
+
+.p_main{
+  text-indent: 24px;
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-bottom: 24px;
+  color: #343484;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 1.3rem;
+  
+  text-align: justify;
+  margin-bottom: 34px;
+}
+.p_text{
+  text-indent: 24px;
+  padding-left: 10px;
+  padding-right: 10px;
+  color: #fff;
+  text-align: center;
+  font-size: 1rem;
+}
+.table_contents{
+  text-indent: 40px;
+}
+.title{
+  text-align: center;
+  /*font-family:  Courier, monospace;*/
+ 
+  color: #343484;
+}
+
+.img_b{
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 95%;
+  /* Верх-лев, Верх-прав, Низ-прав, Низ-лев */
+  border-radius: 0px 0px 14px 14px; 
+    
+}
 
 
 .btn{
@@ -86,38 +124,31 @@ background-color: #548bca;
 color: #fff;
 border: none;
 }
-.p_main{
-  text-indent: 24px;
-  padding-left: 10px;
-  padding-right: 10px;
+.iconca{
+  display: block;
+  float: left; margin-left: 10px;
   
-  font-size: 1.2rem;
-  text-align: justify;
+  width: 14%;
+  max-width: 100px;
+  height: auto;
+  object-fit: contain;
+  /* Верх-лев, Верх-прав, Низ-прав, Низ-лев   */
+  border-radius: 24px 24px 24px 24px; 
+  margin-right:24px;
+ 
 }
-.p_text{
-  text-indent: 24px;
-  padding-left: 10px;
-  padding-right: 10px;
-  color: #fff;
-  text-align: center;
-  font-size: 1rem;
-}
-.table_contents{
-  text-indent: 40px;
-}
-.title{
-  text-align: center;
-  color: #343484;
+.name{color: #0f7f30;}
+.nameh4{color: #0f7f30;
+font-size: 16px; font-weight: bold;
 }
 
-.img_b{
+.div1{
+  display: flexbox;
+  background-color: aquamarine;
+}
+.div2{
   display: block;
-  margin-left: auto;
-  margin-right: auto;
-  width: 95%;
-  /* Верх-лев, Верх-прав, Низ-прав, Низ-лев */
-  border-radius: 0px 0px 14px 14px; 
-    
+  background-color: rgb(52, 140, 111);
 }
 
 </style>
@@ -125,22 +156,51 @@ border: none;
 </HEAD>
 <BODY>
   <div id="main" class="main">
-   <div><img class="img_a" src="./hfat2.png"></div>
- 
-  <div class="content" >
-    <h1 class="title" >Статус платежа </h1>
-    <h2  class="title" > 
-      Платеж прошел успешно.<br>
-Спасибо за выбор нашего Приложения
-    </h2>  
    
-    <h3 class="title">По вопросам работы Приложения обращайтесь во встроеннй чат в самом Приложении или через rmsbond@mail.ru</h3>
-    
-     
+  <div><img class="img_a" src="./hfat2.png"></div>
+  <div class="content" >
+    <h1 class="title" > Добро пожаловать на нашу страницу!</h1>
+    <p  class="p_main" > Здесь Вы найдете программные решения которые:
+      <lu> 
+        <li>Откроют дополнительные возможности Вашего устройства под управлением операционной системы Android. </li>
+        <li>Сделают его более защищенным от стороннего вредоносного ПО. </li>
+         <li> Позволят более эффективно использовать Ваш смартфон, раскрыв весь его потенциал.</li>
+    </lu>
+    </p>
   </div>
+  <div class="content" >
+    <h3 class="title" > Вот что сегодня мы можем Вам предложить:</h3>
+
+     <h4 class="title" ><a href="gdeon/gdeon.html"><span class="name">«ГдеОн»</span></a> </h4>
+     
+        <img class="iconca" src="./lpzbg.png">        
+        
+        <p  class="p_main" >      
+          Просто позвоните и узнаете где находится вызываемый абонент.         
+        </p>      
+  
+    <h4 class="title" ><a href="gbond/gbond.html"><span class="name">«Guard Bond»</span></a> </h4>
+    
+      <img class="iconca" src="./shild_bg_f.png"> 
+      
+      <p  class="p_main" >      
+        "Защита_Связи" находит приложения "шпионы"        
+      </p>
+  
+  </div>
+    
+   <!--
+    
+
+    <p class="p_text">По вопросам работы Приложения обращайтесь во встроеннй чат в самом Приложении или через rmsbond@mail.ru</p>
+    -->
+     
+  
   
   
 </div>
 
 </BODY>
 </HTML>
+
+
