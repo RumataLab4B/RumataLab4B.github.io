@@ -1,1 +1,317 @@
+<HTML lang="ru">
+<HEAD>
+  <meta charset="UTF-8">
+  
+  <style>
+   body{
+    /*background-image: url("green8.png"); */
+    background-repeat: no-repeat; /* Prevents the image from tiling */
+    background-size: cover;      /* Scales the image to cover the entire container */
+    background-attachment: fixed;/* Fixes the image position during scrolling */
+    background-color: #cccccc;   /* Fallback color if the image fails to load */
+    background-image: linear-gradient(to bottom, #00175a, #00175a); /* #6ec06ec8, #638063); */
+    
+    color: #343484;
+    font-family: 'Times New Roman', Times, serif;
+  font-size: 1.1rem;
+    
+    }
+    .main{
+      background-image: url("blueFon1.png");
+      background-repeat: no-repeat;
+      background-size: cover;  
+      background-attachment: fixed;/* Fixes the image position during scrolling */     
+      border-radius: 14px;
+       padding-top: 10px;
+       padding-bottom: 40px;
+       width: 98%; /* Занимает всю ширину */
+      max-width: 1080px; /* Но не более 1200px */
+      aspect-ratio: 9 / 16; /* Сохраняет пропорцию */
+      margin-left: auto;
+       margin-right: auto;
+    }
+  
+    .img_a{
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+      width: 98%;     
+      border-radius: 14px;  /* Верх-лев, Верх-прав, Низ-прав, Низ-лев */
+    
+}
+    .content{
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+      width: 90%;
+      border-radius: 14px;
+      margin-top: 10px;
+     
+      padding-top: 10px;
+      padding-bottom: 10px;
+      padding-left: 14px;
+      padding-right: 14px;
+      background-color: #FFFFFF; /* rgb(88, 88, 88);  */
 
+    }
+
+.p_main{
+  text-indent: 24px;
+  padding-left: 10px;
+  padding-right: 10px;
+  color: #343484;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 1.1rem;
+  
+  text-align: justify;
+}
+.p_text{
+  text-indent: 24px;
+  padding-left: 10px;
+  padding-right: 10px;
+  color: #fff;
+  text-align: center;
+  font-size: 1rem;
+}
+.table_contents{
+  text-indent: 40px;
+}
+.title{
+  text-align: center;
+  /*font-family:  Courier, monospace;*/
+ 
+  color: #343484;
+}
+
+.img_b{
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 80%;
+  /* Верх-лев, Верх-прав, Низ-прав, Низ-лев */
+  border-radius: 0px 0px 0px 0px;     
+}
+.iconca{
+  float: left; margin-left: 10px;
+  
+  width: 14%;
+  /* Верх-лев, Верх-прав, Низ-прав, Низ-лев */
+  border-radius: 24px 24px 24px 24px; 
+  margin-right:24px;
+    
+}
+
+.btn_bottom{
+  position: fixed;
+  bottom: 20px; /* отступ от нижнего края */
+  z-index: 9999; /* чтобы кнопка не перекрывалась другими элементами */
+  /*left: 50%;
+  transform: translateX(-50%);
+  display: block; */
+  
+  width: 80%;
+  max-width: 800px;
+  margin-left: 10%;
+ 
+  font-size: 48px;
+  color: #fff;
+  background-color: #447bba;
+  padding: 14px 34px;
+  border: solid #0066cc 0px;
+  box-shadow: rgb(0, 0, 0) 0px 0px 0px 0px;
+  border-radius: 14px;
+  
+  text-align: center;  
+  cursor: pointer;
+ 
+  }
+  .btn_bottom:hover{
+  
+  background-color: #104888;
+  color: #fff;
+  border: none;
+  }
+
+  .btn{
+  /*font-family: Roboto, sans-serif;
+  font-weight: 100; */
+  font-size: 48px;
+  color: #fff;
+  background-color: #447bba;
+  padding: 14px 34px;
+  border: solid #0066cc 0px;
+  box-shadow: rgb(0, 0, 0) 0px 0px 0px 0px;
+  border-radius: 14px;
+  transition : 500ms;
+  transform: translateY(0);
+  text-align: center;
+  margin: auto;
+  cursor: pointer;
+  display: block; margin: 0 auto;
+  margin-top: 14px;
+  }
+  .btn:hover{
+  transition : 500ms;
+  padding: 14px 40px;
+  transform : translateY(-0px);
+  background-color: #548bca;
+  color: #fff;
+  border: none;
+  }
+
+
+
+li { text-align: justify;}
+  .name{color: #0f7f30;}
+  .container_video{
+    display: block; 
+    margin-top: 14px;  margin-bottom: 14px;
+    cursor: pointer;
+    width: 100%;
+  }
+  video {
+    display: none;
+   /* display: block;  margin: auto;    */
+    width: 70%;
+    height: auto;
+    margin: auto;
+  }
+  .img_v{
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 14px; margin-bottom: 14px;
+  width: 70%;
+  /* Верх-лев, Верх-прав, Низ-прав, Низ-лев */
+  border-radius: 14px 14px 14px 14px;     
+}
+
+</style>
+
+</HEAD>
+<BODY>
+  <div id="main" class="main">
+    <a href="https://www.rustore.ru/catalog/app/com.bond.guardbond" >
+      <button class="btn_bottom" type="button">Загрузить на RuStore</button>
+    </a>  
+   
+  <div><img class="img_a" src="./hfat2.png"></div>
+
+  <div class="content" >    
+    <h3 class="title" > Приложение <span class="name">"Guard Bond"</span></h3>
+    <h4 class="title" > "Защита Связи"</h4>
+    <h4 class="title" > Находит и сортирует по степени опасности приложения которые:</h4>
+    <p  class="p_main" > 
+      <img class="iconca" src="./shild_bg_f.png">
+      <lu>         
+        <li>перехватывают СМС и звонки пользователя;</li>
+          <li>просматривают ваши СМС;</li>
+          <li> подслушивают (имеют доступ к микрофону); </li>
+        <li>устанавливают сторонние приложения; </li>
+         <li>являются администраторами Вашего смартфона;</li>
+    </lu>
+    </p>
+  </div>
+
+  
+    
+    <div class="content" >
+      <h3 class="title" > Про безопасность</h3>
+      <p  class="p_main" > 
+        <div><img class="iconca" src="./vor1gb480.png"></div>
+         Наибольшую угрозу личным сбережениям пользователю смартфона, на сегодняшний день,  представляют приложения с допуском читать и отправлять СМС.
+         Злоумышленнику, в этом случае, даже нет необходимости звонить владельцу смартфона и под разными предлогами выведывать секретный код доступа
+          полученный по СМС от банка или сервиса Госуслуг. Приложение автоматически перехватывает полученное СМС, еще до того как его увидит пользователь,
+           и может транслировать его содержание на сервер злоумышленника или, в отсутствии интернет соединения, отправить ему СМС.
+        <br><span class="name">"Guard Bond"</span> сканирует все приложения установленные на смартфоне на наличие доступа на перехват звонков и СМС сообщений пользователя.
+         В результате, выводится полный список приложений с указанным доступом разделенный на три группы:
+         <lu>         
+          <li>системные;</li>
+          <li>предустановленные;</li>
+           <li>установленные самим пользователем или кем то без его ведома; </li>           
+      </lu>
+          <div class="container_video" >
+            <div><img class="img_v" id="preview" src="./gb_play3.png"></div>
+            <video id="video_sp" controls>
+              <source src="./gbond7.mp4" type="video/mp4" >
+              Ваш браузер не поддерживает встроенные видео.
+          </video>
+          </div>
+           
+       
+      
+      </p>      
+    </div>
+   
+    <div class="content" >
+      <h3 class="title" > Важные особенности</h3>
+      <p  class="p_main" ><span class="name">«Guard Bond»</span> является локальным приложением (не расходует интернет трафик).
+        Использует системную архитектуру безопасности операционной системы Android для выявления приложений с разрешениями и допусками, которые
+представляют критическую опасность для сохранения конфедициальной информации пользователя.
+  Поэтому, при работе у него нет необходимости обращаться к серверу разработчика (передавать данные и подгружать необходимую информацию). 
+  В отличии от приложений антивирусов, <span class="name">«Guard Bond»</span> осуществляет проверку установленных приложений только при запуске приложения самим пользователем.
+   Поэтому не расходует ресурсы смартфона:
+        <lu> 
+          <li>работает независимо от интернет соединения; </li>
+          <li>не расходует интернет трафик; </li>
+          <li>не занимает места в оперативной памяти; </li>
+          <li>не расходует заряд батареи;</li>
+          <li>не уменьшает производительность процессора;  </li>
+        </lu>
+        
+      </p>           
+    </div>  
+   
+    </div>
+   
+    <p class="p_text">По вопросам работы Приложения обращайтесь во встроеннй чат в самом Приложении или через rmsbond@mail.ru</p>  
+  
+</div>
+
+<script  defer>
+  const container = document.querySelector('.container_video');
+  const img = document.getElementById('preview');
+  const video = document.getElementById('video_sp');
+  container.addEventListener('click', function() {
+      img.style.display = 'none'; // Скрываем картинку
+      video.style.display = 'block'; // Показываем видео
+      video.play(); // Запускаем видео [6]
+  });
+  video.addEventListener('play', () => {
+    // scrollIntoView - плавно прокручивает к элементу
+    video.scrollIntoView({
+        behavior: 'smooth', // плавность
+        block: 'center',    // выравнивание по центру вертикали
+        inline: 'center'    // выравнивание по центру горизонтали
+    });
+});
+video.addEventListener('ended', function() {
+  img.style.display = 'block';
+  video.style.display = 'none'; 
+});
+
+function startVideoGP() {
+    var link = document.getElementById('playLink');
+    var video = document.getElementById('video_gp');
+    
+    link.style.display = 'none';
+    video.style.display = 'block';   
+    video.play();
+    video.addEventListener('play', () => {   
+    video.scrollIntoView({   // scrollIntoView - плавно прокручивает к элементу
+        behavior: 'smooth', // плавность
+        block: 'center',    // выравнивание по центру вертикали
+        inline: 'center'    // выравнивание по центру горизонтали
+    });
+});
+  video.addEventListener('ended', function() {
+    link.style.display = 'block';
+    video.style.display = 'none'; 
+});
+
+}
+ 
+</script>
+
+</BODY>
+</HTML>
